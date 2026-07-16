@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1784203381,,"wq!"
+|2,0,1784203550,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,18 +25,28 @@
 # Registers:
 
 # File marks:
-'0  1  5  ~/index.html
-|4,48,1,5,1784203381,"~/index.html"
+'0  2  6  ~/index.html
+|4,48,2,6,1784203550,"~/index.html"
+'1  1  5  ~/index.html
+|4,49,1,5,1784203381,"~/index.html"
+'2  1  5  ~/index.html
+|4,50,1,5,1784203381,"~/index.html"
 
 # Jumplist (newest first):
+-'  2  6  ~/index.html
+|4,39,2,6,1784203550,"~/index.html"
+-'  1  5  ~/index.html
+|4,39,1,5,1784203532,"~/index.html"
 -'  1  5  ~/index.html
 |4,39,1,5,1784203381,"~/index.html"
 
 # History of marks within files (newest to oldest):
 
 > ~/index.html
-	*	1784203374	0
-	"	1	5
-	^	1	6
-	.	1	6
+	*	1784203546	0
+	"	2	6
+	^	2	7
+	.	2	6
 	+	1	6
+	+	3	0
+	+	2	6
